@@ -1,0 +1,14 @@
+diff --git a/init/main.c b/init/main.c
+index 02f6b6bd6a17..ada8897dcda7 100644
+--- a/init/main.c
++++ b/init/main.c
+@@ -1109,6 +1109,9 @@ static int __ref kernel_init(void *unused)
+ 	system_state = SYSTEM_RUNNING;
+ 	numa_default_policy();
+ 
++	/* P0 Boot Log Message */
++	pr_err("\n##### David Chen (UFID: 9734-5471) Go Gators! #####\n");
++
+ 	rcu_end_inkernel_boot();
+ 
+ 	if (ramdisk_execute_command) {
